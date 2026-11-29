@@ -1,5 +1,5 @@
 class Solution:
-    def nextGreatestLetter(self, letters: List[str], target: str) -> str:
+    def nextGreatestLetter(self, letters: List[str], target: str) -> str: # type: ignore
         res = letters[0]
         flag = False
         for ch in letters:
