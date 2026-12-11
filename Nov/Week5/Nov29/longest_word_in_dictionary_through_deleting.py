@@ -1,5 +1,5 @@
 class Solution:
-    def longestWord(self, words: List[str]) -> str:
+    def longestWord(self, words: List[str]) -> str: # type: ignore
         words.sort()
         ans = []
 

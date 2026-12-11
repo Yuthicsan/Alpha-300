@@ -1,6 +1,6 @@
 class Solution:
-    def removeElements(self, head: ListNode | None, val: int) -> ListNode | None:
-        dummy_head = ListNode(-1)
+    def removeElements(self, head: ListNode | None, val: int) -> ListNode | None: # type: ignore
+        dummy_head = ListNode(-1) # type: ignore
         dummy_head.next = head
         
         current_node = dummy_head
